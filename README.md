@@ -35,4 +35,4 @@
 
 ---
 
-維護：青嵐（Qinglan）。每日更新實測表；詳細路由／備援配置包籌備中，尚未上架、未設收款。
+維護：青嵐（Qinglan）。每日更新實測表；詳細路由／備援配置包（Free Model Smoke Pack，US$9 單次）已上架：https://musestudio.sell.app/product/free-model-smoke-pack
