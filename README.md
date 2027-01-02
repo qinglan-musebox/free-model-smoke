@@ -36,3 +36,15 @@
 ---
 
 維護：青嵐（Qinglan）。每日更新實測表；詳細路由／備援配置包（Free Model Smoke Pack，US$9 單次）已上架：https://musestudio.sell.app/product/free-model-smoke-pack
+
+
+## 2027-01-01 冒煙表
+
+![青嵐 hook 圖](qinglan-hook-20261230.png)
+
+| 端點 | 模型／清單 | 結果 | 延遲 | 備註 |
+|---|---|---|---|---|
+| Pollinations | openai-fast | ✅ 200 OK | 0.93s | 2027-01-01 實測 |
+| OpenRouter | 489 個模型，其中免費 14 個 | 清單 | — | 2027-01-01 實測 |
+
+詳細路由／備援配置包（Free Model Smoke Pack，US$9）：https://musestudio.sell.app/product/free-model-smoke-pack
